@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e47c80;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 430px;
+  background: white;
+  margin: 150px auto;
+  position: relative;
+  border-radius: 10px;
+  padding-top: 120px;
+}
+
+.product-image {
+  width: 85%;
+  height: 250px;
+  position: absolute;
+  top: -100px;
+  left: 7.5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card-content {
+  padding: 50px 25px 25px;
+   
+
+.at {
+  color: rgb(237, 8, 149);
+  font-size: 22px;
+}
+
+h2 {
+  margin-top: 10px;
+}
+
+.description {
+  margin-top: 15px;
+  color: blueviolet;
+  line-height: 1.5
+}
+}
+
+.options-title {
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+.colours {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.colour {
+  width: 30px;
+  height: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.colour.active {
+  outline: 2px solid black;
+  outline-offset: 3px;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.buy-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.buy-button:hover {
+  background: #e21111;
+}
